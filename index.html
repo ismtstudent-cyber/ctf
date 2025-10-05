@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>Beginner CTF — Index</title>
+    <style>
+      body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; max-width:900px; margin:40px auto; line-height:1.5; padding:0 20px; }
+      header { margin-bottom: 24px; }
+      .challenge { background:#f7f7f8; padding:12px; border-radius:8px; margin-bottom:12px; box-shadow:0 2px 6px rgba(0,0,0,0.04); }
+      code { background:#eef; padding:2px 6px; border-radius:4px; }
+      a.button { display:inline-block; background:#2563eb; color:white; padding:8px 12px; border-radius:6px; text-decoration:none; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Beginner CTF — Practice Pack</h1>
+      <p>5 short beginner challenges (Forensics, Crypto, Web, Reverse, Stego). Flags use the format <code>flag{...}</code>.</p>
+      <p>Files are included below. Instructions are in each challenge file or in the README.</p>
+    </header>
+    <section>
+      <div class="challenge">
+        <h2>1. Forensics — mystery_log.txt (Easy)</h2>
+        <p>Open <code>mystery_log.txt</code> and decode the hex payload to ASCII.</p>
+        <a class="button" href="./mystery_log.txt" download>Download</a>
+      </div>
+      <div class="challenge">
+        <h2>2. Crypto — note.enc (Easy → Medium)</h2>
+        <p>Caesar cipher. Try shifting letters to reveal the flag.</p>
+        <a class="button" href="./note.enc" download>Download</a>
+      </div>
+      <div class="challenge">
+        <h2>3. Web — index_page.html (Easy)</h2>
+        <p>Open the page and view source to find the hidden comment with the flag.</p>
+        <a class="button" href="./index_page.html" download>Download</a>
+      </div>
+      <div class="challenge">
+        <h2>4. Reverse — tinyprog.c (Medium)</h2>
+        <p>Compile and run or read the source to find the passphrase and flag.</p>
+        <a class="button" href="./tinyprog.c" download>Download</a>
+      </div>
+      <div class="challenge">
+        <h2>5. Stego — hidden.png.txt (Medium)</h2>
+        <p>Simulated PNG metadata containing the flag. Use <code>strings</code> or open the file.</p>
+        <a class="button" href="./hidden.png.txt" download>Download</a>
+      </div>
+    </section>
+    <footer style="margin-top:24px;color:#555">
+      <p>Also included: <code>README.md</code> with full instructions and <code>check_flags.py</code> — a simple auto-checker.</p>
+    </footer>
+  </body>
+</html>
